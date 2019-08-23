@@ -1,4 +1,4 @@
-**NOTE:** _This wiki is still work in progress. The information is likely to be incomplete at this time._  
+**NOTE:** _This wiki is still work in progress [WIP]. The information is likely to be incomplete at this time._  
 
 Welcome to the dscPortal wiki!
 
