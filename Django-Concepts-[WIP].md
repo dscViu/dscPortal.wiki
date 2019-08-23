@@ -10,15 +10,19 @@
 
 ## URLs
 
-Django builds urls dynamically based on urls patterns that you define in the 'urls.py' files.
+The URLs for your app are defined in the 'urls.py' files (ie: 'dscPortal/urls.py' and 'landingPage/urls.py').
 
-The URLs for your app are defined in the 'urls.py' files.
+The 'dscPortal/urls.py' looks for matches to the requester URL, in order of appearance. 
 
-ie: 'dscPortal/urls.py' and 'landingPage/urls.py'.
+An empty string refers to the url without anything else after it (ie: 'dscviu.ca/')
+In our project, we defined the 'landingPage' app to be... _well, the landing page_... as such: 
 
-The 'dscPortal/urls.py' looks for matches in order of appearance. 
-
-An empty string refers to the url without anything else after it (ie: dscviu.ca)
+```
+urlpatterns = [  
+  path('', include('landingPage.urls')),
+  ...
+]
+```
 
 For other urls, you need to add the path in this format:
 	path('myapp', include('myapp.urls')),
