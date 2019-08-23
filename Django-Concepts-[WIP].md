@@ -66,7 +66,7 @@ Models are the foundation of using databases in Django. As we are currently usin
 
 
 ## SETTINGS 
-dscPortal/settings.py OR more generally mysite/settings.py
+dscPortal/settings.py
 
 As per the name, the 'settings.py' file is the settings for the whole project. Here you define security settings, your database, your apps, timezone, static image folders and much more. 
 
