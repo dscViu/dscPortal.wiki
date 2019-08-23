@@ -55,13 +55,13 @@ The next time you launch the app and go to 'dscviu.ca/myapp':
 ## VIEWS
  
 Django 'views' are basically the Python code (no html) that handle the app. 
-For example, in 'landingPage/views.py', we have some code to do the following:
-	
-	- Create a Google API instance for Google Calendar and Google Sheets
-	- Create/Store encrypted credentials
-	- Read Google Calendar, storing the values in variables
-	- Read POST requests submitted by the user (ie: users registers), and append that information to a specific Google Sheet
-	- Render a template (the HTML code). The template is located in 'landingPage/templates/landingPage/index.html'
+For example, in 'landingPage/views.py', we have some code to do the following:  
+
+- Create a Google API instance for Google Calendar and Google Sheets
+- Create/Store encrypted credentials
+- Read Google Calendar, storing the values in variables
+- Read POST requests submitted by the user (ie: users registers), and append that information to a specific Google Sheet
+- Render a template (the HTML code). The template is located in 'landingPage/templates/landingPage/index.html'
 
 
 ## MODELS
