@@ -1,3 +1,6 @@
 Welcome to the dscPortal wiki!
 
-This is a test
+## Backend  
+- Django
+- Google APIs
+- Google Cloud Platform & Google App Engine
