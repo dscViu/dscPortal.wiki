@@ -1,5 +1,3 @@
-# Backend
-
 ## Django 
 
 ![](https://www.sayonetech.com/media/uploads/zinnia/Python-Django-Web-Development.jpg)
