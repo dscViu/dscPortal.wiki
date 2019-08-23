@@ -4,8 +4,8 @@
 
 The backend for this app is written in Django. Django is a Python-based free and open-source web framework. Read more about Django and find documentation at [djangoproject.com](djangoproject.com). If you're new to Django, I specifically recommend you complete [this tutorial](https://docs.djangoproject.com/en/2.2/intro/tutorial01/).  
 
-#### Why Django?  
-- Written in Python, which is an easy to learn widely used language
+#### Why we chose Django?  
+- Written in Python
 - Easy to learn
 - Scalable _- used by many services such as Instagram and Spotify_
 - Great [documentation](https://docs.djangoproject.com/en/2.2/) 
