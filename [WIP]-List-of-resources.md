@@ -11,7 +11,14 @@
 - Dealing with static files
   - collectstatic command
 
-## Google API resources 
+## Google API/GCP/GAE resources 
+- Credentials
+- Levels of authorization 
+- Google Calendar API
+  - Calendar ID
+- Google Sheets API
+  - Workbook/Sheet IDs
+  - How to append 
 - About Google Cloud Platform
 - Deploying Django Project on GCP using GAE 
 - About Google App Engine
