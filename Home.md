@@ -1,5 +1,8 @@
 Welcome to the dscPortal wiki!
 
+## Introduction 
+This app was made possible thanks to a collaborative effort of the members of the Developer Student Club at Vancouver Island University. The objective of this guide is to help new developers get onboard quickly and help maintain/develop this app.
+
 ## Backend  
 - [Django](https://github.com/dscViu/dscPortal/wiki/Backend)
 - Google APIs
