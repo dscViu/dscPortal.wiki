@@ -30,26 +30,29 @@ For other urls, you need to add the path in this format:
 
 Let's look at a specific example. To create the URL 'dscviu.ca/myapp'. you should add these paths in this format:
 	
-	- In dscPortal/urls.py (remember this is your project's urls.py, the first place django will look)
+- In dscPortal/urls.py (remember this is your project's urls.py, the first place django will look)
 	
-		urlpatterns = [
-			path('myapp', include('myapp.urls')),
-			...,
-		]
-			
-	- In myapp/urls.py
-		
-		urlpatterns = [
-		path('', views.index, name=index),
-		...,
-		]
+```
+urlpatterns = [
+  path('myapp', include('myapp.urls')),
+  ...,
+]
+```			
 
+- In myapp/urls.py
+
+```		
+urlpatterns = [
+  path('', views.index, name=index),
+  ...,
+]
+```
 
 The next time you launch the app and go to 'dscviu.ca/myapp':
-	- Django will try to match urls in dscPortal/urls.py. It finds a reference to myapp/urls.py
-	- It then looks at 'myapp/urls.py' and finds a match, the empty string
-	- It now knows to open 'myapp/views.py' and to look for the class called 'index'
-	- As for what is rendered, that is handled by 'myapp/views.py'
+- Django will try to match urls in dscPortal/urls.py. It finds a reference to myapp/urls.py
+- It then looks at 'myapp/urls.py' and finds a match, the empty string
+- It now knows to open 'myapp/views.py' and to look for the class called 'index'
+- As for what is rendered, that is handled by 'myapp/views.py'
 	
 
 ## VIEWS
