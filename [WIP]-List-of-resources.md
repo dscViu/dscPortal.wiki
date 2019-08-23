@@ -12,6 +12,7 @@
   - collectstatic command
 
 ## Google API resources 
-- Google Cloud Platform
+- About Google Cloud Platform
 - Deploying Django Project on GCP using GAE 
-- Google App Engine
+- About Google App Engine
+- Dealing with DNS 
