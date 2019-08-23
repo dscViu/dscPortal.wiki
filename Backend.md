@@ -3,8 +3,9 @@
 - [**Django**](#Django)
   - [Why we chose Django?](#why-we-chose-Django)
   - [Setting up your environment](#setting-up-your-environment)
-
-
+  - Create your own branch
+  - Push your changes
+  - Submit a "Pull request"
 - Google APIs
 - Google Cloud Platform & Google App Engine
 
