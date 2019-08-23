@@ -1,13 +1,16 @@
-Django Concepts
-- settings.py
-- urls
-- views
-- model
+# Django Concepts  
+
+## Sections
+- [URLs](#URLS)
+- [views](#VIEWS)
+- [Templates](#TEMPLATES)
+- [models](#MODELS)
+- [settings.py](#SETTINGS)
 
 
-====  URLS:  ===== 
+## URLs
 
-django builds urls dynamically based on urls patterns that you define in the 'urls.py' files.
+Django builds urls dynamically based on urls patterns that you define in the 'urls.py' files.
 
 The URLs for your app are defined in the 'urls.py' files.
 
@@ -45,8 +48,8 @@ The next time you launch the app and go to 'dscviu.ca/myapp':
 	- As for what is rendered, that is handled by 'myapp/views.py'
 	
 
-===== VIEWS ====
-
+## VIEWS
+ 
 Django 'views' are basically the Python code (no html) that handle the app. 
 For example, in 'landingPage/views.py', we have some code to do the following:
 	
@@ -57,17 +60,17 @@ For example, in 'landingPage/views.py', we have some code to do the following:
 	- Render a template (the HTML code). The template is located in 'landingPage/templates/landingPage/index.html'
 
 
-====== MODELS ==============
+## MODELS
 Models are the foundation of using databases in Django. As we are currently using Google's API to store all the information, this section will be appended at a later time. Read more about Models here.
 
 
 
-======= SETTINGS ==== 
+## SETTINGS 
 dscPortal/settings.py OR more generally mysite/settings.py
 
 As per the name, the 'settings.py' file is the settings for the whole project. Here you define security settings, your database, your apps, timezone, static image folders and much more. 
 
-===== TEMPLATES ===== 
+## TEMPLATES  
 Templates are basically your HTML code on steroids. You could just copy HTML code to a template and have it render - although that would probably defeat the purpose of using Django altogether.
 
 One cool thing about Django is that it can render things dynamically. For example, we have a Google Calendar setup for the DSC events. This app reads from this calendar, and displays the next 2 events from the moment you loaded the page. Pretty cool !
@@ -78,8 +81,3 @@ This is how we did it.
 - Then we call these variables in 'landingPage/templates/landingPage/index.html' using Django's templating language. NOTE that this is not Python, although it looks similar (for reference, the templating language is called Jinja).
 
 That's it!
-
-
-
-Google APIs
-- 
