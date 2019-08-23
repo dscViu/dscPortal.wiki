@@ -1,5 +1,10 @@
+
 # Sections 
-- [Django](#Django)
+- [**Django**](#Django)
+  - [Why we chose Django?](#why-we-chose-Django)
+  - [Setting up your environment](#setting-up-your-environment)
+
+
 - Google APIs
 - Google Cloud Platform & Google App Engine
 
@@ -10,7 +15,7 @@
 
 The backend for this app is written in Django. Django is a Python-based free and open-source web framework. Read more about Django and find documentation at [djangoproject.com](djangoproject.com). If you're new to Django, I specifically recommend you complete [this tutorial](https://docs.djangoproject.com/en/2.2/intro/tutorial01/). You may also find [this django cheatsheet](https://github.com/bringbackthedog/django-cheat-sheet) useful.
 
-#### Why we chose Django?  
+### Why we chose Django?  
 - Written in Python
 - Easy to learn
 - Robust Built-In Template System for HTML rendering
@@ -21,10 +26,18 @@ The backend for this app is written in Django. Django is a Python-based free and
 - Security _- just don't forget to turn DEBUG to False in your settings.py_
 
 
-#### Setting up your environment 
+### Setting up your environment 
+
+**Prerequisites:** Python 3.7  
+We will be listing online resources if you need help in installing Python. Alternatively, reach out to one of us. You can also open an issue on this repo. 
+
+- Clone this repo
+- [Initializing virtualenv](#) (optional)
+- Pip Install requirements
 
 
+### Create your own branch
 
+### Push your changes
 
-
-
+### Submit a "Pull request"
