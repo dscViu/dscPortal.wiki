@@ -7,9 +7,12 @@ The backend for this app is written in Django. Django is a Python-based free and
 #### Why we chose Django?  
 - Written in Python
 - Easy to learn
+- Robust Built-In Template System for HTML rendering
 - Scalable _- used by many services such as Instagram and Spotify_
 - Great [documentation](https://docs.djangoproject.com/en/2.2/) 
 - Database management features
 - Has default Admin section 
-- Robust Built-In Template System for HTML rendering
 - Security _- just don't forget to turn DEBUG to False in your settings.py_
+
+#### Setting up your environment 
+- 
