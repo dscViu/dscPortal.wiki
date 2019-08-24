@@ -49,7 +49,7 @@ Your directory tree could look something like this _('blog/urls.py' might not ex
   
 1. Django looks in your project's 'urls.py' first. Point it to your app's ' urls.py 
 
-**/dscPortal/urls.py**
+_/dscPortal/urls.py_
 ```
 urlpatterns = [  
   path('blog/', include('blog.urls')),
@@ -57,9 +57,9 @@ urlpatterns = [
 ]
 ```
 
-2. Django will then look at your app's 'urls.py'. You should point it to your app's views.py  
+2. Django will then look at your app's 'urls.py'. You should point it to your app's views.py
 
-**blog/urls.py**  
+_blog/urls.py_
 ```
 urlpatterns = [
   path('', views.index, name=index),
@@ -67,26 +67,11 @@ urlpatterns = [
 ]
 ```
 
+That's it! Now when someone requests the URL 'dscviu.ca/blog', they will be redirected to your 'blog/views.py'. 
 
-
-How Django processes a request
-Django always look in the project's urls.py first (dscPortal/urls.py). So you will point this to your app's urls.py. 
-Then when Django gets to your app's urls.py, you will point to your app's [view](#). 
-
-
-e.g. : To 
-
-
-```bash
-├── dscPortal 
-│   └── urls.py
-├── blog
-│   └── urls.py
-```
-
-
-An empty string refers to the url without anything else after it (ie: 'dscviu.ca/')
-In our project, we defined the 'landingPage' app to be... _well, the landing page_... as such: 
+**NOTE:**  
+An empty string refers to the url without anything else after it _(ie: 'dscviu.ca/')_
+In our project, we defined the landingPage app to be... _well, the landing page_... hence our project's 'urls.py' looks something like this
 
 ```
 urlpatterns = [  
@@ -94,37 +79,6 @@ urlpatterns = [
   ...
 ]
 ```
-
-For other urls, you need to add the path in this format:
-	path('myapp', include('myapp.urls')),
-
-
-Let's look at a specific example. To create the URL 'dscviu.ca/myapp'. you should add these paths in this format:
-	
-- In dscPortal/urls.py (remember this is your project's urls.py, the first place django will look)
-	
-```
-urlpatterns = [
-  path('myapp', include('myapp.urls')),
-  ...,
-]
-```			
-
-- In myapp/urls.py
-
-```		
-urlpatterns = [
-  path('', views.index, name=index),
-  ...,
-]
-```
-
-The next time you launch the app and go to 'dscviu.ca/myapp':
-- Django will try to match urls in dscPortal/urls.py. It finds a reference to myapp/urls.py
-- It then looks at 'myapp/urls.py' and finds a match, the empty string
-- It now knows to open 'myapp/views.py' and to look for the class called 'index'
-- As for what is rendered, that is handled by 'myapp/views.py'
-	
 
 ## VIEWS
  
