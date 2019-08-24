@@ -92,9 +92,11 @@ For example, in 'landingPage/views.py', we have some code to do the following:
 
 ## MODELS
 
+```
 ├── dscPortal 
 └── landingPage
       └── models.py
+```
 
 Models are the foundation of using databases in Django. Instead of using complex SQL queries, Django uses models to communicate with the databases. 
 
