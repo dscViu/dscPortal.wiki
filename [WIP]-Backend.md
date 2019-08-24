@@ -33,10 +33,13 @@ The backend for this app is written in Django. Django is a Python-based free and
 We will be listing online resources if you need help in installing Python. Alternatively, reach out to one of us. You can also open an issue on this repo. 
 
 - Clone this repo
-- Create your own branch
+- Create your own branch: _"name-dev"_ 
 - [Initialize your virtualenv](#) (optional)
 - Pip Install requirements
+
+### Submitting your changes 
 - Make your changes locally 
 - Test locally 
 - Commit and Push your changes to your branch 
-- Submit a "Pull request" if you want to merge your changes with the development branch 
+- Submit a ** Pull request ** if you want to merge your changes with the development branch
+ 
