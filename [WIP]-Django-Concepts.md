@@ -80,8 +80,6 @@ urlpatterns = [
 
 A view is simply a Python function that takes a Web request and returns a Web response. This response can be the HTML contents of a Web page, or a redirect, or a 404 error, or an XML document, or an image . . . or anything, really. The view itself contains whatever arbitrary logic is necessary to return that response.
  
-In other words, the view is Python code that handle 
-Django 'views' are basically the Python code (no html) that handle the app. 
 
 For example, in 'landingPage/views.py', we have some code to do the following:  
 
@@ -93,8 +91,12 @@ For example, in 'landingPage/views.py', we have some code to do the following:
 
 
 ## MODELS
-Models are the foundation of using databases in Django. As we are currently using Google's API to store all the information, this section will be appended at a later time. Read more about Models here.
+Models are the foundation of using databases in Django. Instead of using complex SQL queries, Django uses models to communicate with the databases. 
 
+Here's a good representation from [djangobook.com](djangobook.com)  
+![](https://djangobook.com/wp-content/uploads/Django_ORM_600.png)
+
+As we are currently using Google's API to store all the information, this section will be appended at a later time. Read more about Models here.
 
 
 ## SETTINGS 
