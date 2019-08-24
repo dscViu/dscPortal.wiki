@@ -96,7 +96,7 @@ Models are the foundation of using databases in Django. Instead of using complex
 Here's a good representation from [djangobook.com](djangobook.com)  
 ![](https://djangobook.com/wp-content/uploads/Django_ORM_600.png)
 
-As we are currently using Google's API to store all the information, this section will be appended at a later time. Read more about Models here.
+As we are currently using Google's API to store all the information, this section will be appended at a later time. [Read more about Models here](https://docs.djangoproject.com/en/2.2/topics/db/models/).
 
 
 ## SETTINGS 
