@@ -2,10 +2,10 @@
 
 Welcome to the dscPortal wiki!  
 
-# Sections  
-- ## [Intro](#)
-- ## [Backend](#)
-- ## [Frontend](#)  
+## Sections  
+- ### [Intro](#)
+- ### [Backend](#)
+- ### [Frontend](#)  
 
 
 ## Introduction 
