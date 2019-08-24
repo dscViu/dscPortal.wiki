@@ -117,8 +117,8 @@ As per the name, the settings file contains the settings for the whole project. 
 ```bash
 ├── dscPortal 
 └── landingPage
-    ├── templates
-        ├── landingPage
+    └── templates
+        └── landingPage
             └── index.html
 
 ```
