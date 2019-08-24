@@ -34,15 +34,27 @@
 
 ```bash
 ├── dscPortal 
-│   ├── ...
 │   └── urls.py
 ├── landingPage
-│   ├── ...
 │   └── urls.py
 ```
-The URLs for your app are defined in the 'urls.py' files (ie: 'dscPortal/urls.py' and 'landingPage/urls.py').
+To design URLs for an app, you create a Python module informally called a URLconf (URL configuration). A URLconf maps URL patterns to views.
 
-The 'dscPortal/urls.py' looks for matches to the requester URL, in order of appearance. 
+e.g. : To create the URL _dscviu.ca**/blog**_ 
+
+You should already have an app called blog ([see how to create an app](#)). 
+
+```bash
+├── dscPortal 
+│   └── urls.py
+├── blog
+│   └── urls.py
+```
+
+/dscPortal/urls.py 
+
+/blog/urls.py 
+
 
 An empty string refers to the url without anything else after it (ie: 'dscviu.ca/')
 In our project, we defined the 'landingPage' app to be... _well, the landing page_... as such: 
