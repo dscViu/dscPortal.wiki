@@ -105,6 +105,8 @@ dscPortal/settings.py
 As per the name, the 'settings.py' file is the settings for the whole project. Here you define security settings, your database, your apps, timezone, static image folders and much more. 
 
 ## TEMPLATES  
+Being a web framework, Django needs a convenient way to generate HTML dynamically. The most common approach relies on templates. A template contains the static parts of the desired HTML output as well as some special syntax describing how dynamic content will be inserted.
+
 Templates are basically your HTML code on steroids. You could just copy HTML code to a template and have it render - although that would probably defeat the purpose of using Django altogether.
 
 One cool thing about Django is that it can render things dynamically. For example, we have a Google Calendar setup for the DSC events. This app reads from this calendar, and displays the next 2 events from the moment you loaded the page. Pretty cool !
