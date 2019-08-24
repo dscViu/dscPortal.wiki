@@ -104,7 +104,7 @@ As we are currently using Google's API to store all the information, this sectio
 ├── dscPortal 
     └── settings.py
 ```
-dscPortal/settings.py
+
 
 A Django settings file contains all the configuration of your Django installation. 
 
@@ -113,6 +113,16 @@ As per the name, the settings file contains the settings for the whole project. 
 [...read more about Django Settings](https://docs.djangoproject.com/en/2.2/ref/settings/)
 
 ## TEMPLATES  
+
+```bash
+├── dscPortal 
+└── landingPage
+    ├── templates
+        ├── landingPage
+            └── index.html
+
+```
+
 Being a web framework, Django needs a convenient way to generate HTML dynamically. The most common approach relies on templates. A template contains the static parts of the desired HTML output as well as some special syntax describing how dynamic content will be inserted.
 
 For example, we have a calendar display on our landing page. The events in the calendar are generated dynamically from Google Calendar's API. Pretty cool !
