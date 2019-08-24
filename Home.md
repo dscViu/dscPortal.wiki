@@ -23,6 +23,14 @@ This project was made possible thanks to a collaborative effort of the members o
   - ## [Frontend](#)  
     - ### [SASS](#)
 
+# Sections  
+- ## [Backend]()
+- ## [Frontend](#)  
+
+
+
+
+
 
 ## Backend  
 - [Django](https://github.com/dscViu/dscPortal/wiki/Backend)
