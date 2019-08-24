@@ -36,7 +36,7 @@
 To design URLs for an app, you create a Python module informally called a URLconf (URL configuration). A URLconf maps URL patterns to a [view](#). 
 
 **Here's an example:**  
-&nbsp;&nbsp;&nbsp;&nbsp;Let's say we have a blog app and want to create the URL **dscviu.ca/blog** for it. 
+&nbsp;&nbsp;&nbsp;&nbsp;Let's say we have a blog app and want to create the URL **dscviu.ca/blog** for it.    
 &nbsp;&nbsp;&nbsp;&nbsp;Your directory tree could look something like this _('blog/urls.py' might not exist, in this case [create a urls.py file](#) in your blog folder)_
 
 ```bash
