@@ -7,6 +7,7 @@
 - [Templates](#TEMPLATES)
 - [models](#MODELS)
 - [settings.py](#SETTINGS)  
+- [static files[WIP]](#STATIC)
 
 ## Django Apps 
 
@@ -155,4 +156,7 @@ For example, we have a calendar display on our landing page. The events in the c
 - We call the desired elements of the array in the template 
 - When the template is rendered, the static HTML is displayed and the events are generated dynamically
 
+## Static Files
+
+_placeholder_
 That's it!
