@@ -53,13 +53,13 @@ urlpatterns = [
 ]
 ```
 
-2. Django will then look at your app's 'urls.py'. You should point it to your app's views.py
+2. Django will then look at your app's 'urls.py'. 
 
-&nbsp;&nbsp;&nbsp;_blog/urls.py_
 
 ```
 ├── dscPortal 
-    └── urls.py
+└──  blog
+      └── urls.py
 ```
 &nbsp;&nbsp;&nbsp; You should point it to your app's views.py
 
