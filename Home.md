@@ -3,9 +3,9 @@
 Welcome to the dscPortal wiki!  
 
 ## Sections  
-- #### [Intro](#Introduction)
-- #### [Backend](#Backend)
-- #### [Frontend](#Fronted)  
+- ### [Intro](#Introduction)
+- ### [Backend](#Backend)
+- ### [Frontend](#Fronted)  
 
 
 ## Introduction 
@@ -36,10 +36,10 @@ The backend for this app is written in Django. Django is a Python-based free and
 
 ___
 ### Google Cloud Platform
-
+![]()
 ___
 ### Google App Engine
-
+![](https://images.app.goo.gl/erev2PyB9AoPuc7G9)
 ___
 ## Frontend 
 
