@@ -7,14 +7,10 @@
 - [models](#MODELS)
 - [settings.py](#SETTINGS)  
 
-
-============================
-
-
-## URLs
+## The Directory Tree 
 
 ```bash
-├── app
+├── dscPortal 
 │   ├── css
 │   │   ├── **/*.css
 │   ├── favicon.ico
@@ -34,6 +30,16 @@
 └── .gitignore
 ```
 
+## URLs
+
+```bash
+├── dscPortal 
+│   ├── ...
+│   └── urls.py
+├── landingPage
+│   ├── ...
+│   └── urls.py
+```
 The URLs for your app are defined in the 'urls.py' files (ie: 'dscPortal/urls.py' and 'landingPage/urls.py').
 
 The 'dscPortal/urls.py' looks for matches to the requester URL, in order of appearance. 
