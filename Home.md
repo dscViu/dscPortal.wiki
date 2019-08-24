@@ -2,6 +2,12 @@
 
 Welcome to the dscPortal wiki!  
 
+# Sections  
+- ## [Intro](#)
+- ## [Backend](#)
+- ## [Frontend](#)  
+
+
 ## Introduction 
 This project was made possible thanks to a collaborative effort of the members of the Developer Student Club at Vancouver Island University. The objective of this guide is to help new developers get onboard quickly and help maintain/develop this project.  
 
@@ -23,9 +29,7 @@ This project was made possible thanks to a collaborative effort of the members o
   - ## [Frontend](#)  
     - ### [SASS](#)
 
-# Sections  
-- ## [Backend]()
-- ## [Frontend](#)  
+
 
 
 
