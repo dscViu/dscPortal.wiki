@@ -39,7 +39,8 @@ ___
 ![](https://cloud.google.com/images/home/home-campaign-anthos.jpg)
 ___
 ### Google App Engine
-![](https://storage.googleapis.com/gweb-cloudblog-publish/images/pythonudf1.max-300x300.PNG)
+![](https://storage.googleapis.com/gweb-cloudblog-publish/images/pythonudf1.max-300x300.PNG)  
+
 ![](images/google_app_engine_banner.jpg)
 ___
 ## Frontend 
