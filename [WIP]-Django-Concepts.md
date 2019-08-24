@@ -77,8 +77,12 @@ urlpatterns = [
 [...read more about Django URLs](https://docs.djangoproject.com/en/2.2/topics/http/urls/)  
   
 ## VIEWS
+
+A view is simply a Python function that takes a Web request and returns a Web response. This response can be the HTML contents of a Web page, or a redirect, or a 404 error, or an XML document, or an image . . . or anything, really. The view itself contains whatever arbitrary logic is necessary to return that response.
  
+In other words, the view is Python code that handle 
 Django 'views' are basically the Python code (no html) that handle the app. 
+
 For example, in 'landingPage/views.py', we have some code to do the following:  
 
 - Create a Google API instance for Google Calendar and Google Sheets
