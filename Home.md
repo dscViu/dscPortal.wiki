@@ -2,7 +2,7 @@
 
 Welcome to the dscPortal wiki!
 
-#Sections 
+# Sections 
 
 - [Django Concepts](https://github.com/dscViu/dscPortal/wiki/%5BWIP%5D-Django-Concepts)
 - [Backend](https://github.com/dscViu/dscPortal/wiki/%5BWIP%5D-Backend)
