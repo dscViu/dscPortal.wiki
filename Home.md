@@ -5,6 +5,14 @@ Welcome to the dscPortal wiki!
 ## Sections  
 - [Intro](#Introduction)
 - [Backend](#Backend)
+  - [Django](#)
+    - [Django Concepts](https://github.com/dscViu/dscPortal/wiki/%5BWIP%5D-Django-Concepts)
+    - [Backend](https://github.com/dscViu/dscPortal/wiki/%5BWIP%5D-Backend)
+    - [Creating a New App](https://github.com/dscViu/dscPortal/wiki/%5BWIP%5D-Creating-a-new-app)
+    - [Adding to an Existing App](https://github.com/dscViu/dscPortal/wiki/%5BWIP%5D-Adding-to-an-existing-app)
+    - [List of Resources](https://github.com/dscViu/dscPortal/wiki/%5BWIP%5D-List-of-resources)    
+
+
 - [Frontend](#Fronted)  
 
 
