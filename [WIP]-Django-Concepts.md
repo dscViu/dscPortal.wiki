@@ -40,9 +40,8 @@
 ```
 To design URLs for an app, you create a Python module informally called a URLconf (URL configuration). A URLconf maps URL patterns to views.
 
-e.g. : To create the URL _dscviu.ca**/blog**_ 
-
-You should already have an app called blog ([see how to create an app](#)). 
+e.g. : To create the URL **dscviu.ca/blog** 
+_You should already have an app called blog ([see how to create a Django app](#))._
 
 ```bash
 ├── dscPortal 
@@ -52,9 +51,20 @@ You should already have an app called blog ([see how to create an app](#)).
 ```
 
 /dscPortal/urls.py 
+```
+urlpatterns = [  
+  path('/blog', include(blog.urls')),
+  ...
+]
+```
 
+```
 /blog/urls.py 
-
+urlpatterns = [
+  path('', views.index, name=index),
+  ...,
+]
+```
 
 An empty string refers to the url without anything else after it (ie: 'dscviu.ca/')
 In our project, we defined the 'landingPage' app to be... _well, the landing page_... as such: 
