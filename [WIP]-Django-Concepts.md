@@ -57,7 +57,7 @@ urlpatterns = [
 ]
 ```
 
-2. Django will then look at your app's 'urls.py'. 
+**2.** Django will then look at your app's 'urls.py'. 
 
 
 ```
