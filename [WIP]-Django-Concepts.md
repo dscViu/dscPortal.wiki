@@ -5,9 +5,11 @@
 - [views](#VIEWS)
 - [Templates](#TEMPLATES)
 - [models](#MODELS)
-- [settings.py](#SETTINGS)
+- [settings.py](#SETTINGS)  
+
 
 ============================
+
 
 ## URLs
 
