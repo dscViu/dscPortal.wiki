@@ -15,11 +15,11 @@ This project was made possible thanks to a collaborative effort of the members o
 ## Backend 
 
 - [Django](#)
-  - ### [Django Concepts](https://github.com/dscViu/dscPortal/wiki/%5BWIP%5D-Django-Concepts)
-  - ### [Backend](https://github.com/dscViu/dscPortal/wiki/%5BWIP%5D-Backend)
-  - ### [Creating a New App](https://github.com/dscViu/dscPortal/wiki/%5BWIP%5D-Creating-a-new-app)
-  - ### [Adding to an Existing App](https://github.com/dscViu/dscPortal/wiki/%5BWIP%5D-Adding-to-an-existing-app)
-  - ### [List of Resources](https://github.com/dscViu/dscPortal/wiki/%5BWIP%5D-List-of-resources)  
+  - [Django Concepts](https://github.com/dscViu/dscPortal/wiki/%5BWIP%5D-Django-Concepts)
+  - [Backend](https://github.com/dscViu/dscPortal/wiki/%5BWIP%5D-Backend)
+  - [Creating a New App](https://github.com/dscViu/dscPortal/wiki/%5BWIP%5D-Creating-a-new-app)
+  - [Adding to an Existing App](https://github.com/dscViu/dscPortal/wiki/%5BWIP%5D-Adding-to-an-existing-app)
+  - [List of Resources](https://github.com/dscViu/dscPortal/wiki/%5BWIP%5D-List-of-resources)  
 
 - [Google Cloud Platform](#)
 - [Google App Engine](#)  
