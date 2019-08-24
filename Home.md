@@ -16,7 +16,7 @@ Welcome to the dscPortal wiki!
 - [Frontend](#Fronted)  
 
 <pre> 
-├── <a href=#><em>Intro</em> </a>
+├── <a href=#><strong>Intro</strong> </a>
 ├── Backend 
 │     ├── Django
 │     │     ├── Django Concepts 
