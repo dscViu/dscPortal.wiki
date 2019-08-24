@@ -43,7 +43,7 @@ Your directory tree could look something like this _('blog/urls.py' might not ex
   
 1. Django looks in your project's 'urls.py' first. Point it to your app's ' urls.py 
 
-_/dscPortal/urls.py_
+&nbsp;&nbsp;&nbsp;&nbsp;_/dscPortal/urls.py_
 ```
 urlpatterns = [  
   path('blog/', include('blog.urls')),
@@ -53,7 +53,7 @@ urlpatterns = [
 
 2. Django will then look at your app's 'urls.py'. You should point it to your app's views.py
 
-_blog/urls.py_
+&nbsp;&nbsp;&nbsp;&nbsp;_blog/urls.py_
 ```
 urlpatterns = [
   path('', views.index, name=index),
