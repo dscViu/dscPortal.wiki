@@ -158,5 +158,6 @@ For example, we have a calendar display on our landing page. The events in the c
 
 ## Static Files
 
-_placeholder_
+_placeholder_  
+
 That's it!
