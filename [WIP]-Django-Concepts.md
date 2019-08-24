@@ -1,6 +1,7 @@
 # Django Concepts  
 
 ## Sections
+- [Django apps](#)
 - [URLs](#URLS)
 - [views](#VIEWS)
 - [Templates](#TEMPLATES)
@@ -32,16 +33,27 @@
 
 ## URLs
 
+To design URLs for an app, you create a Python module informally called a URLconf (URL configuration). A URLconf maps URL patterns to a [view](#). 
+
+Here's an example:  
+  Let's say we have a blog app and want to create the URL **dscviu.ca/blog** for it. 
+  Your directory tree could look something like this. 
+
 ```bash
 ├── dscPortal 
 │   └── urls.py
-├── landingPage
-│   └── urls.py
-```
-To design URLs for an app, you create a Python module informally called a URLconf (URL configuration). A URLconf maps URL patterns to views.
+├── blog
+│   ├── urls.py
+│   └── views.py
 
-e.g. : To create the URL **dscviu.ca/blog** 
-_You should already have an app called blog ([see how to create a Django app](#))._
+```
+
+Django always look in the project's urls.py first (dscPortal/urls.py). So you will point this to your app's urls.py. 
+Then when Django gets to your app's urls.py, you will point to your app's [view](#). 
+
+
+e.g. : To 
+
 
 ```bash
 ├── dscPortal 
@@ -53,7 +65,7 @@ _You should already have an app called blog ([see how to create a Django app](#)
 /dscPortal/urls.py 
 ```
 urlpatterns = [  
-  path('/blog', include(blog.urls')),
+  path('blog/', include('blog.urls')),
   ...
 ]
 ```
