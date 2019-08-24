@@ -36,8 +36,7 @@
 To design URLs for an app, you create a Python module informally called a URLconf (URL configuration). A URLconf maps URL patterns to a [view](#). 
 
 **Here's an example:**  
-&nbsp;&nbsp;&nbsp;&nbsp;Let's say we have a blog app and want to create the URL **dscviu.ca/blog** for it. 
-&nbsp;&nbsp;&nbsp;&nbsp;Your directory tree could look something like this. 
+&nbsp;&nbsp;&nbsp;&nbsp;Let's say we have a blog app and want to create the URL **dscviu.ca/blog** for it. Your directory tree could look something like this _('blog/urls.py' might not exist, in this case [create a urls.py file](#) in your blog folder)_
 
 ```bash
 ├── dscPortal 
@@ -46,23 +45,10 @@ To design URLs for an app, you create a Python module informally called a URLcon
 │   ├── urls.py
 │   └── views.py
 
-```
 
-Django always look in the project's urls.py first (dscPortal/urls.py). So you will point this to your app's urls.py. 
-Then when Django gets to your app's urls.py, you will point to your app's [view](#). 
+1. Django looks in your project's 'urls.py' first. Point your project's 'urls.py' to your app's ' urls.py 
 
-
-e.g. : To 
-
-
-```bash
-├── dscPortal 
-│   └── urls.py
-├── blog
-│   └── urls.py
-```
-
-/dscPortal/urls.py 
+**/dscPortal/urls.py**
 ```
 urlpatterns = [  
   path('blog/', include('blog.urls')),
@@ -77,6 +63,24 @@ urlpatterns = [
   ...,
 ]
 ```
+
+
+
+How Django processes a request
+Django always look in the project's urls.py first (dscPortal/urls.py). So you will point this to your app's urls.py. 
+Then when Django gets to your app's urls.py, you will point to your app's [view](#). 
+
+
+e.g. : To 
+
+
+```bash
+├── dscPortal 
+│   └── urls.py
+├── blog
+│   └── urls.py
+```
+
 
 An empty string refers to the url without anything else after it (ie: 'dscviu.ca/')
 In our project, we defined the 'landingPage' app to be... _well, the landing page_... as such: 
