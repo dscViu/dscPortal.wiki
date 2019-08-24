@@ -15,7 +15,7 @@ Welcome to the dscPortal wiki!
 
 - [Frontend](#Fronted)  
 
-
+<pre> 
 ├── Intro 
 ├── Backend 
 │     ├── Django
@@ -25,7 +25,7 @@ Welcome to the dscPortal wiki!
 │     └──  Google App Engine 
 │
 └── Front End
-
+</pre>
 
 ## Introduction 
 This project was made possible thanks to a collaborative effort of the members of the Developer Student Club at Vancouver Island University. The objective of this guide is to help new developers get onboard quickly and help maintain/develop this project.  
