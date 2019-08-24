@@ -123,12 +123,11 @@ As per the name, the settings file contains the settings for the whole project. 
 ```
 
 
-`├── dscPortal `
-`└── landingPage
+`├── dscPortal`
+`└── landingPage`
 `     └── templates`
 `          └── landingPage`
-`               └── `**`index.html`**`
-```
+`               └── `**`index.html`**
 
 
 Being a web framework, Django needs a convenient way to generate HTML dynamically. The most common approach relies on templates. A template contains the static parts of the desired HTML output as well as some special syntax describing how dynamic content will be inserted.
