@@ -119,13 +119,12 @@ As per the name, the settings file contains the settings for the whole project. 
 └── landingPage
      └── templates
           └── landingPage
-               └── <em>index.html</em>
+               └── index.html
 ```
 
-
-
-
 Being a web framework, Django needs a convenient way to generate HTML dynamically. The most common approach relies on templates. A template contains the static parts of the desired HTML output as well as some special syntax describing how dynamic content will be inserted.
+
+The view renders the templates, in this case **index.html**. 
 
 For example, we have a calendar display on our landing page. The events in the calendar are generated dynamically from Google Calendar's API. Pretty cool !
 
@@ -133,5 +132,6 @@ For example, we have a calendar display on our landing page. The events in the c
 - We call the Google Calendar API in the app's views.py 
 - We store the events in an array using a loop in the views.py 
 - We call the desired elements of the array in the template 
+- When the template is rendered, the static HTML is displayed and the events are generated dynamically
 
 That's it!
