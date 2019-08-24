@@ -36,8 +36,10 @@ The backend for this app is written in Django. Django is a Python-based free and
 ___
 ### Google Cloud Platform
 
+___
 ### Google App Engine
 
+___
 ## Frontend 
 
 
