@@ -17,7 +17,7 @@ This project was made possible thanks to a collaborative effort of the members o
 
 
 
-
+## Links
 - [Django Concepts](https://github.com/dscViu/dscPortal/wiki/%5BWIP%5D-Django-Concepts)
 - [Creating a new app](https://github.com/dscViu/dscPortal/wiki/%5BWIP%5D-Creating-a-new-app)
 - [Adding to an existing app](https://github.com/dscViu/dscPortal/wiki/%5BWIP%5D-Adding-to-an-existing-app)
