@@ -36,10 +36,10 @@ The backend for this app is written in Django. Django is a Python-based free and
 
 ___
 ### Google Cloud Platform
-![]()
+![](https://cloud.google.com/images/home/home-campaign-anthos.jpg)
 ___
 ### Google App Engine
-![](https://images.app.goo.gl/erev2PyB9AoPuc7G9)
+![](https://storage.googleapis.com/gweb-cloudblog-publish/images/pythonudf1.max-300x300.PNG)
 ___
 ## Frontend 
 
