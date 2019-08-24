@@ -15,6 +15,12 @@ This project was made possible thanks to a collaborative effort of the members o
 ## Backend 
 
 - [Django](#)
+  - ### [Django Concepts](https://github.com/dscViu/dscPortal/wiki/%5BWIP%5D-Django-Concepts)
+  - ### [Backend](https://github.com/dscViu/dscPortal/wiki/%5BWIP%5D-Backend)
+  - ### [Creating a New App](https://github.com/dscViu/dscPortal/wiki/%5BWIP%5D-Creating-a-new-app)
+  - ### [Adding to an Existing App](https://github.com/dscViu/dscPortal/wiki/%5BWIP%5D-Adding-to-an-existing-app)
+  - ### [List of Resources](https://github.com/dscViu/dscPortal/wiki/%5BWIP%5D-List-of-resources)  
+
 - [Google Cloud Platform](#)
 - [Google App Engine](#)  
 
@@ -108,16 +114,3 @@ The backend for this app is written in Django. Django is a Python-based free and
     - ### [SASS](#)
 
 
-
-
-
-
-
-
-## Backend  
-- [Django](https://github.com/dscViu/dscPortal/wiki/Backend)
-- [Google APIs](#)
-- [Google Cloud Platform & Google App Engine](#)
-
-## Front End 
-- [Sass](#)
