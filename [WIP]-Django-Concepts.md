@@ -43,7 +43,7 @@ Your directory tree could look something like this _('blog/urls.py' might not ex
     └── views.py
 ```
   
-**1.** Django looks in your project's 'urls.py' first. Point it to your app's ' urls.py 
+**1.** Django looks in your project's 'urls.py' first.  
 
 ```
 └──  dscPortal
