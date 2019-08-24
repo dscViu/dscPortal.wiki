@@ -29,16 +29,14 @@ The backend for this app is written in Django. Django is a Python-based free and
 
 ### Setting up your environment 
 
-**Prerequisites:** Python 3.7  
+**Prerequisites:** Python 3.7, Git
 We will be listing online resources if you need help in installing Python. Alternatively, reach out to one of us. You can also open an issue on this repo. 
 
 - Clone this repo
-- [Initializing virtualenv](#) (optional)
+- Create your own branch
+- [Initialize your virtualenv](#) (optional)
 - Pip Install requirements
-
-
-### Create your own branch
-
-### Push your changes
-
-### Submit a "Pull request"
+- Make your changes locally 
+- Test locally 
+- Commit and Push your changes to your branch 
+- Submit a "Pull request" if you want to merge your changes with the development branch 
