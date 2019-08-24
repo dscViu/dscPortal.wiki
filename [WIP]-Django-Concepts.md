@@ -107,13 +107,10 @@ As per the name, the 'settings.py' file is the settings for the whole project. H
 ## TEMPLATES  
 Being a web framework, Django needs a convenient way to generate HTML dynamically. The most common approach relies on templates. A template contains the static parts of the desired HTML output as well as some special syntax describing how dynamic content will be inserted.
 
-Templates are basically your HTML code on steroids. You could just copy HTML code to a template and have it render - although that would probably defeat the purpose of using Django altogether.
+For example, we have a calendar display on our landing page. The events in the calendar are generated dynamically from Google Calendar's API. Pretty cool !
 
-One cool thing about Django is that it can render things dynamically. For example, we have a Google Calendar setup for the DSC events. This app reads from this calendar, and displays the next 2 events from the moment you loaded the page. Pretty cool !
-
-This is how we did it.
-- First we defined the variables that hold the data in 'landingPage/views.py'. The Google Calendar API is used to get the next 2 event from the moment it is called. 
-
-- Then we call these variables in 'landingPage/templates/landingPage/index.html' using Django's templating language. NOTE that this is not Python, although it looks similar (for reference, the templating language is called Jinja).
+**This is how we did it:**
+We call the Google Calendar API in the app's views.py and store the events in an array. 
+We call the desired elements of the array in the template.
 
 That's it!
