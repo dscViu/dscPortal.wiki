@@ -1,8 +1,8 @@
-- [**Django**](#Django)
-  - [Why we chose Django?](#why-we-chose-Django)
-  - [Setting up your environment](#setting-up-your-environment)
-  - Create your own branch
-  - Push your changes
-  - Submit a "Pull request"
-- Google APIs
-- Google Cloud Platform & Google App Engine
+## Backend 
+- [About Django](https://github.com/dscViu/dscPortal/wiki/%5BWIP%5D-Backend)
+- [Django Concepts](https://github.com/dscViu/dscPortal/wiki/%5BWIP%5D-Django-Concepts)
+- [Google Cloud Platform](#)
+- [Google App Engine](#)  
+
+## Frontend 
+- [Sass](#)
