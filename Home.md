@@ -18,10 +18,9 @@ This project was made possible thanks to a collaborative effort of the members o
 - [Google App Engine](#)  
 
   
-
+### Django
 ![](https://www.sayonetech.com/media/uploads/zinnia/Python-Django-Web-Development.jpg)
 
-### Django
 The backend for this app is written in Django. Django is a Python-based free and open-source web framework. Read more about Django and find documentation at [djangoproject.com](djangoproject.com). If you're new to Django, I specifically recommend you complete [this tutorial](https://docs.djangoproject.com/en/2.2/intro/tutorial01/). You may also find [this django cheatsheet](https://github.com/bringbackthedog/django-cheat-sheet) useful.
 
 #### Why we chose Django?  
