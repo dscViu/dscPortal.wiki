@@ -8,22 +8,24 @@
 - [models](#MODELS)
 - [settings.py](#SETTINGS)  
 
-## The Directory Tree 
+## Django Apps 
 
 ```bash
-├── dscPortal 
-│   ├── css
-│   │   ├── **/*.css
-│   ├── favicon.ico
-│   ├── images
-│   ├── index.html
-│   ├── js
-│   │   ├── **/*.js
-│   └── partials/template
-├── dist (or build)
-├── README.md
-└── .gitignore
+dscPortal 
+  ├── dscPortal 
+  └── landingPage 
+
 ```
+The term **Django Project** describes a Django web application.  
+In our case, the project name is dscPortal. It is the name of the outer directory (and this git repo). _Not to be confused with the dscPortal/dscPortal folder, which contains the files that affect the whole project, such as **[settings.py](#SETTINGS), [urls.py](#URLS)**.
+
+The term **Django Application** describes a Python package that provides some set of features. Applications may be reused in various projects.  
+
+In our case, **landingPage** is the name of an app in our **dscPortal project**.
+
+Applications include some combination of models, views, templates, template tags, static files, URLs, etc. They’re generally wired into projects with the INSTALLED_APPS setting and optionally with other mechanisms such as URLconfs, etc. 
+
+There’s no restriction that a project package can’t also be considered an application and have models, etc. (which would require adding it to INSTALLED_APPS).
 
 ## URLs
 
