@@ -41,5 +41,5 @@ We will be listing online resources if you need help in installing Python. Alter
 - Make your changes locally 
 - Test locally 
 - Commit and Push your changes to your branch 
-- Submit a ** Pull request ** if you want to merge your changes with the development branch
+- Submit a **Pull request** if you want to merge your changes with the development branch
  
