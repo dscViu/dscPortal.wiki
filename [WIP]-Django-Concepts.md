@@ -61,6 +61,7 @@ urlpatterns = [
 ├── dscPortal 
     └── urls.py
 ```
+&nbsp;&nbsp;&nbsp; You should point it to your app's views.py
 
 ```
 urlpatterns = [
