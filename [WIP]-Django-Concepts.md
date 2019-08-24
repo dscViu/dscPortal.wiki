@@ -109,8 +109,9 @@ Being a web framework, Django needs a convenient way to generate HTML dynamicall
 
 For example, we have a calendar display on our landing page. The events in the calendar are generated dynamically from Google Calendar's API. Pretty cool !
 
-**This is how we did it:**
-We call the Google Calendar API in the app's views.py and store the events in an array. 
-We call the desired elements of the array in the template.
+**This is how we did it:**  
+- We call the Google Calendar API in the app's views.py 
+- We store the events in an array using a loop in the views.py 
+- We call the desired elements of the array in the template 
 
 That's it!
