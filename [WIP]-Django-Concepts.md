@@ -74,7 +74,8 @@ urlpatterns = [
 ]
 ```
 
-[Read more about Django URLs](https://docs.djangoproject.com/en/2.2/topics/http/urls/)
+[...read more about Django URLs](https://docs.djangoproject.com/en/2.2/topics/http/urls/)  
+  
 ## VIEWS
  
 Django 'views' are basically the Python code (no html) that handle the app. 
