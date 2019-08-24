@@ -100,6 +100,10 @@ As we are currently using Google's API to store all the information, this sectio
 
 
 ## SETTINGS 
+```
+├── dscPortal 
+    └── settings.py
+```
 dscPortal/settings.py
 
 A Django settings file contains all the configuration of your Django installation. 
