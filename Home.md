@@ -3,9 +3,9 @@
 Welcome to the dscPortal wiki!  
 
 ## Sections  
-- ### [Intro](#Introduction)
-- ### [Backend](#Backend)
-- ### [Frontend](#Fronted)  
+- #### [Intro](#Introduction)
+- #### [Backend](#Backend)
+- #### [Frontend](#Fronted)  
 
 
 ## Introduction 
