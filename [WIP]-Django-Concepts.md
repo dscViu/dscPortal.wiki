@@ -1,6 +1,6 @@
 ## Sections
 - [About Django](#Django)
-- [Django apps](#)
+- [Django apps](#Django-Apps)
 - [URLs](#URLS)
 - [views](#VIEWS)
 - [Templates](#TEMPLATES)
