@@ -143,7 +143,10 @@ As we are currently only using Google services and APIs, this section will be ap
 ├── dscPortal 
     └── settings.py
 ```
-
+<pre>
+├── dscPortal 
+    └── <a href=https://github.com/dscViu/dscPortal/blob/master/dscPortal/settings.py>settings.py</a>
+</pre>
 
 A Django settings file contains all the configuration of your Django installation. 
 
