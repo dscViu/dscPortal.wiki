@@ -1,3 +1,5 @@
+_Check out this [Django Cheat Sheet](https://github.com/bringbackthedog/django-cheat-sheet/blob/master/README.md)_
+
 ## Sections
 - [About Django](#Django)
 - [Django apps](#Django-Apps)
