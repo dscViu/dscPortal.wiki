@@ -110,6 +110,13 @@ urlpatterns = [
   
 ## VIEWS
 
+<pre>
+├── dscPortal 
+└──  landingPage
+      └── <a href=https://github.com/dscViu/dscPortal/blob/master/landingPage/views.py>views.py</a>
+</pre>
+
+
 A view is simply a Python function that takes a Web request and returns a Web response. This response can be the HTML contents of a Web page, or a redirect, or a 404 error, or an XML document, or an image . . . or anything, really. The view itself contains whatever arbitrary logic is necessary to return that response.
  
 
