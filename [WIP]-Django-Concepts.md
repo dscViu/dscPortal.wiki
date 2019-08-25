@@ -1,5 +1,5 @@
 ## Sections
-- [Django](#Django)
+- [About Django](#Django)
 - [Django apps](#)
 - [URLs](#URLS)
 - [views](#VIEWS)
@@ -8,9 +8,7 @@
 - [settings.py](#SETTINGS)  
 - [static files[WIP]](#STATIC)
 
-# Django Concepts 
-
-# Django 
+# About Django 
 
 ![](https://www.sayonetech.com/media/uploads/zinnia/Python-Django-Web-Development.jpg)
 
