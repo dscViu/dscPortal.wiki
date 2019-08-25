@@ -10,6 +10,7 @@ This project was made possible thanks to a collaborative effort of the members o
 - [Django Concepts](https://github.com/dscViu/dscPortal/wiki/%5BWIP%5D-Django-Concepts)
 - [Google Cloud Platform](#)
 - [Google App Engine](#)  
+- [List of Resources](https://github.com/dscViu/dscPortal/wiki/%5BWIP%5D-List-of-resources)
 
 ## Frontend 
 - [Sass](#)
