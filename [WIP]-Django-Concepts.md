@@ -1,4 +1,4 @@
-# Sections
+## Sections
 - [Django](#Django)
 - [Django apps](#)
 - [URLs](#URLS)
@@ -8,7 +8,7 @@
 - [settings.py](#SETTINGS)  
 - [static files[WIP]](#STATIC)
 
-## Django 
+# Django 
 
 ![](https://www.sayonetech.com/media/uploads/zinnia/Python-Django-Web-Development.jpg)
 
