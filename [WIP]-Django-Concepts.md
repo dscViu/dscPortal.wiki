@@ -39,7 +39,7 @@ In our case, the project name is dscPortal. It is the name of the outer director
 
 The term **Django Application** describes a Python package that provides some set of features. Applications may be reused in various projects.  
 
-In our case, **landingPage** is an app in our **dscPortal project**.
+In our case, **[landingPage](https://github.com/dscViu/dscPortal/tree/master/landingPage)** is an app in our **dscPortal project**.
 
 Applications include some combination of models, views, templates, template tags, static files, URLs, etc. They’re generally wired into projects with the INSTALLED_APPS setting and optionally with other mechanisms such as URLconfs, etc. 
 
