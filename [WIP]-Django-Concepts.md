@@ -139,10 +139,6 @@ As we are currently only using Google services and APIs, this section will be ap
 
 
 ## SETTINGS 
-```
-├── dscPortal 
-    └── settings.py
-```
 <pre>
 ├── dscPortal 
     └── <a href=https://github.com/dscViu/dscPortal/blob/master/dscPortal/settings.py>settings.py</a>
@@ -156,13 +152,13 @@ As per the name, the settings file contains the settings for the whole project. 
 
 ## TEMPLATES  
 
-```bash
+<pre>
 ├── dscPortal 
 └── landingPage
      └── templates
           └── landingPage
-               └── index.html
-```
+               └── <a href=https://github.com/dscViu/dscPortal/blob/master/landingPage/templates/landingPage/index.html>index.html</a>
+</pre>
 
 Being a web framework, Django needs a convenient way to generate HTML dynamically. The most common approach relies on templates. A template contains the static parts of the desired HTML output as well as some special syntax describing how dynamic content will be inserted.
 
