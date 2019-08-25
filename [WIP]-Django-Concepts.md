@@ -8,6 +8,8 @@
 - [settings.py](#SETTINGS)  
 - [static files[WIP]](#STATIC)
 
+# Django Concepts 
+
 # Django 
 
 ![](https://www.sayonetech.com/media/uploads/zinnia/Python-Django-Web-Development.jpg)
@@ -24,7 +26,7 @@ The backend for this app is written in Django. Django is a Python-based free and
 - Has default Admin section 
 - Security _- just don't forget to turn DEBUG to False in your settings.py_
 
-# Django Concepts  
+
 
 ## Django Apps 
 
