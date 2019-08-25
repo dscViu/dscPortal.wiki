@@ -7,7 +7,7 @@ This project was made possible thanks to a collaborative effort of the members o
 
 
 ## Backend 
-- [Django](#)
+- [Django Cpncepts](https://github.com/dscViu/dscPortal/wiki/%5BWIP%5D-Django-Concepts)
 - [Google Cloud Platform](#)
 - [Google App Engine](#)  
 
