@@ -1,7 +1,7 @@
 _Check out this [Django Cheat Sheet](https://github.com/bringbackthedog/django-cheat-sheet/blob/master/README.md)_
 
 ## Sections
-- [About Django](#Django)
+- [About Django](#About-Django)
 - [Django apps](#Django-Apps)
 - [URLs](#URLS)
 - [views](#VIEWS)
